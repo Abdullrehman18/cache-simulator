@@ -10,7 +10,7 @@ Technical report: [report/Cache_Simulator_Report.docx](report/Cache_Simulator_Re
 | `cache_sim.py` | Simulator: direct-mapped, 2/4/8-way, fully associative; LRU / FIFO / Random |
 | `workloads.py` | Runs the workloads and records every memory access to `traces/` |
 | `run_experiments.py` | Runs every trace on every config → `results/results.csv` + graphs |
-| `gui.py` + `web/index.html` | Browser GUI (liquid-glass design, light/dark mode) served locally |
+| `gui.py` + `web/index.html` | Browser GUI (liquid-glass design) served locally |
 | `gui_tk.py` | Simple Tkinter GUI (fallback, no browser needed) |
 | `test_cache.py` | Hand-checked tests for tag/index math, conflicts, LRU vs FIFO |
 
@@ -49,13 +49,14 @@ is missing). Standard library only; it runs a local server on http://127.0.0.1:8
 stops when the last window closes. Results come from the same `Cache` class as the CLI.
 Plain Tkinter version: `python gui_tk.py`. Launch/close test: `python test_gui.py`.
 
-## Windows installer
+## Windows app
 
-Run `CacheSimulator-Setup.exe` (no Python or admin rights needed). The first launch takes
+`CacheSimulator.exe` runs directly, without installing. `CacheSimulator-Setup.exe` installs the
+same app with Start menu and desktop shortcuts. Neither needs Python or admin rights. The first launch takes
 about 15 s because the app runs the workloads to generate its traces, which are kept in
 `%LOCALAPPDATA%\CacheSimulator` and removed on uninstall.
 
-To build it (output: `installer/Output/CacheSimulator-Setup.exe`):
+To build both (output: `CacheSimulator.exe` and `installer/Output/CacheSimulator-Setup.exe`):
 
 ```
 pip install pyinstaller

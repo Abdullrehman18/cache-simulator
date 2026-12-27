@@ -1,9 +1,9 @@
-# Builds dist\CacheSimulator\CacheSimulator.exe and installer\Output\CacheSimulator-Setup.exe
+# Builds CacheSimulator.exe (single file, runs without installing) and installer\Output\CacheSimulator-Setup.exe
 # Needs: pip install pyinstaller   and   Inno Setup 6 (winget install JRSoftware.InnoSetup)
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
-python -m PyInstaller --noconfirm --clean --windowed --onedir --name CacheSimulator `
+python -m PyInstaller --noconfirm --clean --windowed --onefile --distpath . --name CacheSimulator `
     --icon assets\icon.ico --add-data "web;web" gui.py
 if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed" }
 

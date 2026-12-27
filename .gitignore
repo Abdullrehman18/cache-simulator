@@ -3,6 +3,7 @@ traces/*.txt
 __pycache__/
 build/
 dist/
+/CacheSimulator.exe
 *.spec
 installer/Output/
 .claude/

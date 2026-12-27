@@ -1,4 +1,4 @@
-"""Web GUI for the cache simulator (liquid-glass design, light/dark mode).
+"""Web GUI for the cache simulator (liquid-glass design).
 
 Run:  python gui.py            -> opens http://127.0.0.1:8765 in your browser
       python gui.py --no-browser
