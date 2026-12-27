@@ -1,0 +1,13 @@
+trace,workload,variant,input_size,accesses,reads,writes
+matmul_ijk_N64,matmul,ijk,64,528384,524288,4096
+matmul_ikj_N64,matmul,ikj,64,790528,528384,262144
+matmul_ijk_N96,matmul,ijk,96,1778688,1769472,9216
+matmul_ikj_N96,matmul,ikj,96,2663424,1778688,884736
+array_n50000,array_vs_list,array,50000,50001,50000,1
+linkedlist_n50000,array_vs_list,linkedlist,50000,100001,100000,1
+array_n100000,array_vs_list,array,100000,100001,100000,1
+linkedlist_n100000,array_vs_list,linkedlist,100000,200001,200000,1
+linear_search_n50000,search,linear,50000,611574,611574,0
+binary_search_n50000,search,binary,50000,300,300,0
+linear_search_n100000,search,linear,100000,1281745,1281745,0
+binary_search_n100000,search,binary,100000,312,312,0

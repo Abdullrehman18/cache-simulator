@@ -1,0 +1,8 @@
+# full traces are large; regenerate with: python workloads.py
+traces/*.txt
+__pycache__/
+build/
+dist/
+*.spec
+installer/Output/
+.claude/
