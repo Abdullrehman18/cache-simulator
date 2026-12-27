@@ -2,7 +2,7 @@
 
 Python cache simulator + workload trace generators + experiment runner.
 
-Group: Abdullah (25SP-045-CS), Abdul Basir (25SP-050-CS). Instructor: Talha Ahmed.
+Group: Abdul Rehman (25SP-029-CS), Abdullah (25SP-045-CS), Abdul Basir (25SP-050-CS). Instructor: Talha Ahmed.
 Technical report: [report/Cache_Simulator_Report.docx](report/Cache_Simulator_Report.docx)
 
 | File | Purpose |
